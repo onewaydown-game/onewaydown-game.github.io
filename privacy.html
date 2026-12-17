@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>One Way Down | Privacy Policy</title>
-<meta name="description" content="How lwadev handles local game progress, website visits and support emails for One Way Down.">
+<meta name="description" content="How lwadev handles local game progress, optional wallets, website visits and support emails for One Way Down.">
 <meta name="theme-color" content="#16111f">
 <meta property="og:title" content="One Way Down | Privacy Policy">
-<meta property="og:description" content="How lwadev handles local game progress, website visits and support emails for One Way Down.">
+<meta property="og:description" content="How lwadev handles local game progress, optional wallets, website visits and support emails for One Way Down.">
 <meta property="og:image" content="https://onewaydown-game.github.io/cover.png">
 <link rel="canonical" href="https://onewaydown-game.github.io/privacy.html">
 <link rel="icon" href="dawn-pearl.png"><link rel="stylesheet" href="site.css">
@@ -20,22 +20,30 @@
 </div></header>
 <main id="main">
 <article class="doc wrap"><div class="kicker">One Way Down</div><h1>Privacy Policy</h1>
-<p class="date">Last updated <time datetime="2026-12-17">17 December 2026</time></p>
-<p class="intro">This policy covers the One Way Down Android playtest and this information site, both provided by lwadev. For privacy questions, contact <a href="mailto:mrs10.sal10@gmail.com?subject=One%20Way%20Down%20%E2%80%94%20Privacy%20request">mrs10.sal10@gmail.com</a>.</p>
+<p class="date">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
+<p class="intro">This policy covers the One Way Down Android game and its information site, both provided by lwadev. For privacy questions, contact <a href="mailto:mrs10.sal10@gmail.com">mrs10.sal10@gmail.com</a>.</p>
 <section><h2>What the game saves</h2>
-<p>The game works without a player account or a wallet connection. It saves your best depth, crash count, Orbs, relic choices and unlocks, bonus progress and settings locally on your device. It also keeps up to 128 recent run records to avoid counting a reward or crash twice. Older saves can contain legacy timing records.</p>
-<p>The current game code does not send these records to lwadev. It includes no advertising or analytics SDK, and does not request your contacts, precise location, camera or microphone.</p></section>
+<p>You can play without a player account or wallet. For each profile, the game saves your best depth, crash count, Orbs, relic choices and unlocks, bonus progress and settings on your device.</p>
+<p>The game keeps up to 128 recent run records per profile to avoid counting a reward or crash twice. Older saves may also contain timing records.</p>
+<p>The game does not send these records to lwadev. It includes no advertising or analytics SDK and does not request your contacts, precise location, camera or microphone.</p></section>
+<section><h2>Optional wallet connections</h2>
+<p>Only after you choose Show installed wallets does the game ask Android for compatible wallet apps. It refreshes this list when you return to the open picker. The list is used on your phone and is never sent to lwadev.</p>
+<p>If you choose a wallet, the game opens that app to ask for your public Solana address. Your wallet provider handles the request under its own privacy policy. The game never asks for payments, private keys or your seed phrase.</p>
+<p>The game displays your address while connected. It does not send that address or your save to lwadev. It uses a hash of the address as a local profile identifier to keep that save separate from Guest and other addresses. Someone who knows the address can calculate the same identifier.</p>
+<p>The game keeps connection credentials in memory and excludes them from saved progress. Disconnecting returns you to Guest and leaves the wallet save on this device. You can also remove the game’s access in your wallet’s connected apps.</p></section>
 <section><h2>Managing local data</h2>
-<p>Local progress stays on your device until it is replaced or deleted. To erase current progress, open the gear on the home screen and select <strong>Reset local progress</strong>. Settings and legacy timing records are retained.</p>
-<p>Clearing the installed app’s storage in Android removes all its local data, including settings. This can’t be undone through support. If you’re testing in Expo Go, clearing Expo Go’s storage may affect other projects too. Android backup and restore options depend on your device settings.</p></section>
+<p>Progress stays on your device until replaced or deleted. To reset the active profile, open Settings and choose Reset local progress. This keeps your settings and any legacy timing records. Other profiles are unaffected.</p>
+<p>To erase the active save, open Settings, choose Delete this profile and confirm. This deletes local progress, settings, legacy records and the save identifier. Deleting a connected profile also disconnects the game and returns you to Guest. This does not delete the wallet itself. Other profiles remain intact.</p>
+<p>Clearing the installed app’s storage in Android removes all local profiles and settings. The standalone app requests exclusion from Android backup and device transfer. Support cannot restore erased profiles. Clearing Expo Go’s storage may affect other projects too.</p></section>
 <section><h2>Website and testing services</h2>
-<p>This information site has no account form, advertising, tracking pixels or analytics scripts. GitHub Pages hosts this site and the linked developer portfolio. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitor IP addresses for security</a>. GitHub describes its handling of that information in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>.</p>
-<p>If you test through Expo Go, that app and any development server used to load the build may handle technical information separately. See <a href="https://expo.dev/privacy">Expo’s privacy policy</a>. Avoid including sensitive information in error reports.</p></section>
+<p>The information site has no account form, advertising, tracking pixels or analytics scripts. GitHub Pages hosts the site and developer portfolio. GitHub logs visitor IP addresses for security and describes its practices in the GitHub Privacy Statement.</p>
+<p>If you test through Expo Go, that app and the development server may handle technical information separately. Expo’s privacy policy explains its practices. Avoid including sensitive information in error reports.</p></section>
 <section><h2>When you contact support</h2>
-<p>If you email <a href="mailto:mrs10.sal10@gmail.com?subject=One%20Way%20Down%20%E2%80%94%20Support">mrs10.sal10@gmail.com</a>, lwadev receives your email address, your message and any attachments you choose to send. Gmail processes this correspondence. We use it to respond, troubleshoot issues and handle follow-up requests. We keep it as needed for those purposes and any legal obligations. We do not sell personal information or use support messages for advertising.</p>
-<p>You can ask to access, correct or delete your support correspondence by emailing from the address you used. We may need to verify your request. We cannot access local saves remotely.</p></section>
+<p>If you email <a href="mailto:mrs10.sal10@gmail.com">mrs10.sal10@gmail.com</a>, lwadev receives your email address, message and any attachments you send. Gmail processes this correspondence. We use it to respond, troubleshoot and handle follow-up requests. We keep it as needed for those purposes and any legal obligations.</p>
+<p>We do not sell personal information or use support messages for advertising. To request access, correction or deletion of your support correspondence, email us from the address you used. We may need to verify your request. We cannot access local saves remotely.</p></section>
 <section><h2>Children and policy updates</h2>
-<p>If a child has sent personal information to support, a parent or guardian can contact us to request deletion. We’ll post any changes to this policy here and update the date above.</p></section></article>
+<p>We do not seek personal information from children. Minors need a parent or guardian’s permission before playing, enabling wallet discovery or contacting support. If a child has sent personal information to support, a parent or guardian can contact us to request deletion. We’ll date any changes to this policy and include them in an updated version of the game.</p></section>
+</article>
 </main>
 <footer><div class="wrap bar"><a class="credit" href="https://lwadev.github.io/">One Way Down <span>by lwadev</span></a>
 <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></nav></div></footer>

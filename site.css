@@ -79,3 +79,8 @@ footer .bar{gap:12px}footer nav{justify-content:center;gap:8px 22px;flex-wrap:wr
 }
 @media(max-width:530px){.regions{grid-template-columns:repeat(2,minmax(0,1fr))}figcaption{margin-top:10px;font-size:1rem}}
 @media(max-width:370px){.relics{grid-template-columns:1fr}nav{flex-wrap:wrap}.wrap{width:91%}.kicker{letter-spacing:.06em}}
+.profiles{padding:56px 0;border-bottom:1px solid var(--line)}
+.profiles h2{margin-top:16px}
+.profiles p{max-width:65ch}
+.profiles p+p{margin-top:14px}
+#profiles{scroll-margin-top:24px}
